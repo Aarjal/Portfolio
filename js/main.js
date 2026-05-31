@@ -335,31 +335,52 @@ document.addEventListener('DOMContentLoaded', () => {
     revealObserver.observe(el);
   });
 
-  // ===== CONTACT FORM VALIDATION & SIMULATION =====
+  // ===== CONTACT FORM =====
   const contactForm = document.getElementById('contactForm');
-  if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
+  const thankYouSection = document.getElementById('thank-you');
+  const thankYouBackBtn = document.getElementById('thankYouBackBtn');
+
+  if (contactForm && thankYouSection) {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      
+
       const submitBtn = contactForm.querySelector('button[type="submit"]');
       const originalText = submitBtn.innerHTML;
-      
+      const formData = new FormData(contactForm);
+
       submitBtn.disabled = true;
-      submitBtn.innerHTML = `<span>Sending...</span><i class="fas fa-spinner fa-spin"></i>`;
-      
-      // Simulate API call
-      setTimeout(() => {
-        submitBtn.innerHTML = `<span>Success!</span><i class="fas fa-check"></i>`;
-        submitBtn.style.background = '#4ade80';
-        
-        // Reset after 3 seconds
-        setTimeout(() => {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = originalText;
-          submitBtn.style.background = '';
-          contactForm.reset();
-        }, 3000);
-      }, 1500);
+      submitBtn.innerHTML = '<span>Sending...</span><i class="fas fa-spinner fa-spin"></i>';
+
+      try {
+        const response = await fetch(contactForm.action, {
+          method: 'POST',
+          body: formData,
+          headers: { Accept: 'application/json' }
+        });
+
+        if (!response.ok) {
+          throw new Error('Form submission failed');
+        }
+
+        contactForm.reset();
+        document.getElementById('message')?.blur();
+        thankYouSection.classList.add('visible');
+        thankYouSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } catch (error) {
+        alert('Sorry, your message could not be sent right now. Please try again.');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalText;
+      }
+    });
+  }
+
+  if (thankYouBackBtn && thankYouSection) {
+    thankYouBackBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      thankYouSection.classList.remove('visible');
+      history.replaceState(null, '', '#contact');
+      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   }
 });

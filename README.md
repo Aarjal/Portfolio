@@ -1,90 +1,71 @@
 # Aarjal's Personal Portfolio
 
-This repository contains the source code for my personal portfolio website. It is a single-page static site built with HTML, CSS, and vanilla JavaScript. The design features a dark/light glassmorphism style, smooth animations, and an interactive canvas particle background.
+This repository contains the source code for my personal portfolio website. It is a single-page static site built with HTML, CSS, and vanilla JavaScript.
 
 Live site: [aarjalbhattarai.com.np](http://aarjalbhattarai.com.np)
 
----
+## What’s included
 
-## Features and Interactions
+- Dark/light glassmorphism UI
+- Smooth section reveal animations
+- Custom cursor and scroll progress bar
+- Hero particle background
+- Featured projects with real thumbnails
+- Web3Forms-powered contact form
+- In-page thank-you confirmation state
 
-The site is built entirely with native web standards to keep loading times fast and avoid heavy external framework dependencies. Key interactions include:
+## Project structure
 
-- **Custom Preloader:** A loading screen that fades out once all page assets are fully loaded.
-- **Dynamic Particle Background:** An interactive HTML5 canvas particle system in the hero section that renders a moving network of nodes.
-- **Custom Cursor:** A smooth dual-element cursor (a core dot with a trailing ring) that grows and reacts when hovering over links, buttons, and cards.
-- **Typing Effect:** A simple looping typewriter animation displaying core developer disciplines.
-- **Animated Counters:** Statistics (projects, experience years, happy clients) that count up dynamically when the page first loads.
-- **Scroll Progress Indicator:** A bar at the top of the viewport indicating the user's current scroll percentage.
-- **Theme Toggle:** Dark and light modes with preference persistence using localStorage.
-- **Viewport Scroll Reveals:** Dynamic entry animations for sections as the user scrolls down, handled using the Intersection Observer API.
-- **Project Filtering:** Clean scale and fade transitions when sorting projects by category (Websites, Web Apps, UI/UX).
-- **Interactive Contact Form:** Styled input fields with floating labels, active border transitions, and visual success states upon form submission.
+- [index.html](index.html) — main page structure and content
+- [css/style.css](css/style.css) — imports the base and section styles
+- [css/base.css](css/base.css) — global resets, variables, loader, cursor, and shared UI styles
+- [css/sections.css](css/sections.css) — section layouts, cards, contact form, thank-you panel, and responsive rules
+- [js/main.js](js/main.js) — animations, theme toggle, particle background, project filters, reveal logic, and form submission flow
+- [assets/images/profile/](assets/images/profile/) — profile image assets
+- [assets/images/projects/](assets/images/projects/) — project thumbnails used in the featured projects section
+- [CNAME](CNAME) — custom domain configuration
 
----
+## Current content setup
 
-## Project Structure
+### Featured projects
+Each featured project card now uses a thumbnail image from [assets/images/projects/](assets/images/projects/):
 
-- **index.html** - Main page structure and semantic content.
-- **css/style.css** - Entry point stylesheet that imports base.css and sections.css.
-- **css/base.css** - Global styles, resets, CSS custom variables, preloader, custom scrollbar, and cursor styles.
-- **css/sections.css** - Layouts and stylings for individual page sections (Navbar, Hero, About, Skills, Projects, Services, Journey, Contact, Footer).
-- **js/main.js** - Interactive behaviors, theme toggling, particle rendering, filter state, and reveal animations.
-- **CNAME** - Configured custom domain for hosting.
+- `streamflix.jpg`
+- `the-cube.jpg`
+- `web-finder.jpg`
+- `time-tracker.png`
 
----
+### Contact form
+The contact section is connected to Web3Forms using the existing access key in [index.html](index.html). On successful submission:
+
+- the form is cleared
+- the success panel appears inside the page
+- clicking Go Back hides the panel again
+
+There is no separate thank-you page anymore.
+
+## Running locally
+
+Open [index.html](index.html) directly in your browser, or run a local server if you prefer.
+
+Example:
+
+```powershell
+python -m http.server 8000
+```
+
+Then visit http://localhost:8000.
 
 ## Customization
 
-### Content and Text
-All page text and layouts are structured in `index.html`. 
-- **Hero / Stats:** Edit greeting texts and numerical statistics around line 58.
-- **About:** Adjust bio, email, location, and info points around line 111.
-- **Skills:** Modify titles, icons, and skill percentage values via the `data-skill` and `data-width` attributes around line 168.
-- **Projects:** Add or edit project cards around line 229. Use `data-category="web"`, `"app"`, or `"ui"` to control the category filters.
-- **Journey / Timeline:** Update experience items, roles, and dates around line 409.
-
-### Dynamic Scripts
-In `js/main.js`, you can modify key animation parameters:
-- **Typing Text:** Update the words displayed in the typing loop around line 143:
-  ```javascript
-  const words = ['Modern Websites', 'Clean Code', 'Responsive UIs', 'Dynamic Animations'];
-  ```
-- **Particle Count:** Adjust the number of background particles by modifying `particleCount` on line 178.
-
-### Styling and Themes
-The design colors and variables are configured at the top of `css/base.css`. You can change the primary colors, background gradients, and accents:
-```css
-:root[data-theme="dark"] {
-  --bg-primary: #0a0a0f;
-  --bg-secondary: #12121e;
-  --accent: #7c5cfc; /* Primary brand color */
-  ...
-}
-
-:root[data-theme="light"] {
-  --bg-primary: #f9fafb;
-  --bg-secondary: #ffffff;
-  --accent: #6366f1; /* Primary brand color */
-  ...
-}
-```
-
----
-
-## Running Locally
-
-To view the website locally, just double-click `index.html` to open it in your web browser.
-
----
+- Update text and layout in [index.html](index.html)
+- Change colors and spacing in [css/base.css](css/base.css) and [css/sections.css](css/sections.css)
+- Adjust animations and contact form behavior in [js/main.js](js/main.js)
+- Replace project thumbnails in [assets/images/projects/](assets/images/projects/)
 
 ## Deployment
 
-The portfolio is deployed via GitHub Pages to a custom domain.
-
-1. Set up a GitHub repository and push this directory.
-2. Under repository **Settings** -> **Pages**, choose your branch (e.g. `main`) and root folder as the source.
-3. The project includes a `CNAME` file configured with `aarjalbhattarai.com.np`. To map this correctly, ensure your domain provider's DNS records point to GitHub's server IPs.
+This project is ready for static hosting such as GitHub Pages. The `CNAME` file already points to the custom domain `aarjalbhattarai.com.np`.
 
 ---
 

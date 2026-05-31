@@ -129,7 +129,7 @@
       <div class="about-grid">
         <div class="about-image-wrapper">
           <div class="about-image">
-            <img src="1.png" alt="Aarjal Bhattarai" class="about-img">
+            <img src="assets/images/profile/aarjal.png" alt="Aarjal Bhattarai" class="about-img">
             <div class="about-image-border"></div>
             <div class="about-image-dots"></div>
           </div>
@@ -267,12 +267,10 @@
       <div class="projects-grid">
         
 
-        <!-- Project 2: StreamFlix -->
+        <!-- Project 1: StreamFlix -->
         <div class="project-card" data-category="app">
           <div class="project-image">
-            <div class="project-placeholder" style="--ph-hue: 360;">
-              <i class="fas fa-play"></i>
-            </div>
+            <img src="assets/images/projects/streamflix.jpg" alt="StreamFlix project thumbnail" class="project-thumbnail" loading="lazy">
             <div class="project-overlay">
               <a href="#" class="project-link" aria-label="View demo"><i class="fas fa-external-link-alt"></i></a>
               <a href="https://github.com/Aarjal/PROJECT-1" target="_blank" rel="noopener noreferrer"
@@ -289,12 +287,10 @@
           </div>
         </div>
 
-        <!-- Project 1: The Cube -->
+        <!-- Project 2: The Cube -->
         <div class="project-card" data-category="ui">
           <div class="project-image">
-            <div class="project-placeholder" style="--ph-hue: 280;">
-              <i class="fas fa-cube"></i>
-            </div>
+            <img src="assets/images/projects/the-cube.jpg" alt="The Cube project thumbnail" class="project-thumbnail" loading="lazy">
             <div class="project-overlay">
               <a href="#" class="project-link" aria-label="View demo"><i class="fas fa-external-link-alt"></i></a>
               <a href="https://github.com/Aarjal/The-Cube" target="_blank" rel="noopener noreferrer"
@@ -314,9 +310,7 @@
         <!-- Project 3: Smart Web Finder -->
         <div class="project-card" data-category="web">
           <div class="project-image">
-            <div class="project-placeholder" style="--ph-hue: 170;">
-              <i class="fas fa-compass"></i>
-            </div>
+            <img src="assets/images/projects/web-finder.jpg" alt="Smart Web Finder project thumbnail" class="project-thumbnail" loading="lazy">
             <div class="project-overlay">
               <a href="#" class="project-link" aria-label="View demo"><i class="fas fa-external-link-alt"></i></a>
               <a href="https://github.com/Aarjal/Web-finder" target="_blank" rel="noopener noreferrer"
@@ -336,9 +330,7 @@
         <!-- Project 4: Site Time Tracker -->
         <div class="project-card" data-category="app">
           <div class="project-image">
-            <div class="project-placeholder" style="--ph-hue: 250;">
-              <i class="fas fa-clock"></i>
-            </div>
+            <img src="assets/images/projects/time-tracker.png" alt="Site Time Tracker project thumbnail" class="project-thumbnail" loading="lazy">
             <div class="project-overlay">
               <a href="https://github.com/Aarjal/Time_tracker/releases/download/v1.0.0/site-time-tracker.crx"
                 class="project-link" aria-label="Download extension"><i class="fas fa-download"></i></a>
@@ -502,7 +494,7 @@
               <div class="contact-icon"><i class="fas fa-envelope"></i></div>
               <div>
                 <h4>Email</h4>
-                <a href="mailto:aarjalbhattarai@gmail.com">aarjalbhattarai@gmail.com</a>
+                <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=aarjalbhattarai@gmail.com" target="_blank" rel="noopener noreferrer">aarjalbhattarai@gmail.com</a>
               </div>
             </div>
             <div class="contact-item">
@@ -529,7 +521,8 @@
             <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
           </div>
         </div>
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="3a99cd8b-6229-4101-a2dd-a134c1dd104a">
           <div class="form-group">
             <input type="text" id="name" name="name" required placeholder=" ">
             <label for="name">Your Name</label>
@@ -555,6 +548,29 @@
             <i class="fas fa-paper-plane"></i>
           </button>
         </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Thank You Section -->
+  <section id="thank-you" class="thank-you section">
+    <div class="container">
+      <div class="thank-you-card">
+        <div class="thank-you-icon"><i class="fas fa-circle-check"></i></div>
+        <h2>Message sent successfully!</h2>
+        <p>
+          Thank you for reaching out. I’ll review your submission and get back to you soon.
+        </p>
+        <div class="thank-you-actions">
+          <a href="#hero" class="btn btn-primary" id="thankYouBackBtn">
+            <span>Go Back</span>
+            <i class="fas fa-arrow-left"></i>
+          </a>
+          <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=aarjalbhattarai@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>Send Email</span>
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -588,7 +604,6 @@
       </div>
       <div class="footer-bottom">
         <p>&copy; 2026 Aarjal. All rights reserved.</p>
-        <p>Designed & Built with <span class="accent">&hearts;</span> and lots of coffee</p>
       </div>
     </div>
   </footer>
