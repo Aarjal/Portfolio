@@ -1,624 +1,232 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
-
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Aarjal — Creative Frontend Developer specializing in modern, interactive web experiences with HTML, CSS, and JavaScript.">
-  <meta name="keywords" content="frontend developer, web developer, portfolio, HTML, CSS, JavaScript, UI/UX">
-  <meta name="author" content="Aarjal">
-  <title>Aarjal | Frontend Developer Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e6">
+  <meta name="description" content="Aarjal Bhattarai is a Computer Engineering student at Pulchowk Engineering Campus who builds software and follows his curiosity into new things.">
+  <meta name="keywords" content="Aarjal Bhattarai, Computer Engineering, Pulchowk Engineering Campus, student developer, Nepal">
+  <meta name="author" content="Aarjal Bhattarai">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aarjal Bhattarai — Student & Developer">
+  <meta property="og:description" content="I build software, explore ideas, and turn curiosity into things people can use.">
+  <meta property="og:url" content="https://aarjalbhattarai.com.np/">
+  <meta property="og:image" content="https://aarjalbhattarai.com.np/assets/images/profile/aarjal-formal.jpg">
+  <link rel="canonical" href="https://aarjalbhattarai.com.np/">
   <link rel="icon" type="image/png" href="assets/images/profile/favicon.png">
   <link rel="apple-touch-icon" href="assets/images/profile/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <title>Aarjal Bhattarai — Computer Engineering Student & Developer</title>
+  <link rel="stylesheet" href="css/style.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-152SP5L58E"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-152SP5L58E');
   </script>
-  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-  <!-- Loading Screen -->
-  <div id="loader" class="loader">
-    <div class="loader-content">
-      <div class="loader-logo">&lt;A/&gt;</div>
-      <div class="loader-bar">
-        <div class="loader-progress"></div>
-      </div>
-      <p class="loader-text">Loading experience...</p>
-    </div>
-  </div>
-
-  <!-- Custom Cursor -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
-
-  <!-- Scroll Progress -->
-  <div class="scroll-progress" id="scrollProgress"></div>
-
-  <!-- Navigation -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo">&lt;A/&gt;</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-wrap page-width" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Aarjal Bhattarai, home">aarjal<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
-        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
-        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
-        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
-        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
-        <li><a href="#timeline" class="nav-link" data-section="timeline">Journey</a></li>
-        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-github" href="https://github.com/Aarjal" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
       </ul>
-      <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-          <i class="fas fa-moon"></i>
-          <i class="fas fa-sun"></i>
-        </button>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </nav>
+    </nav>
+  </header>
 
-  <!-- Hero Section -->
-  <section id="hero" class="hero">
-    <canvas id="particleCanvas" class="particle-canvas"></canvas>
-    <div class="hero-content">
+  <main id="main">
+    <section class="hero page-width" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Computer Engineering student <span class="eyebrow-divider">·</span> Kathmandu, Nepal</p>
+        <h1 id="hero-title">I build software,<br>explore ideas, and turn<br><span class="underlined">curiosity</span> into things<br>people can use.</h1>
+        <p class="hero-intro">I’m Aarjal, studying Computer Engineering at Pulchowk Engineering Campus. I like getting curious about how things work, then seeing if I can build one myself.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">See what I’ve built <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#about">A little about me <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Portrait of Aarjal Bhattarai">
+        <span class="photo-tape" aria-hidden="true"></span>
+        <figure class="portrait-frame">
+          <img src="assets/images/profile/aarjal-formal.jpg" alt="Aarjal Bhattarai in a dark coat and tie" width="310" height="355" fetchpriority="high">
+        </figure>
+        <div class="hero-stamp"><span>STUDENT</span><span>·</span><span>BUILDER</span></div>
+        <svg class="hero-scribble" viewBox="0 0 120 70" aria-hidden="true"><path d="M4 50C30 10 80 5 105 36M91 23l15 14 10-17" /></svg>
+        <p class="hand-note photo-note">hi, I’m Aarjal!</p>
+      </div>
+      <a class="hero-scroll" href="#projects"><span class="scroll-mark" aria-hidden="true">↓</span> Scroll a little</a>
+    </section>
 
-      <h1 class="hero-title">
-        <span class="hero-greeting">Hello, I'm</span>
-        <span class="hero-name">Aarjal</span>
-        <span class="hero-role">I build <span class="typed-text" id="typedText"></span><span
-            class="cursor-blink">|</span></span>
-      </h1>
-      <p class="hero-description">
-        A passionate frontend developer crafting pixel-perfect, interactive digital experiences
-        that merge creativity with clean code and modern design principles.
-      </p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">
-          <span>View My Projects</span>
-          <i class="fas fa-arrow-right"></i>
-        </a>
-        <a href="#contact" class="btn btn-secondary">
-          <span>Contact Me</span>
-          <i class="fas fa-paper-plane"></i>
-        </a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-number" data-count="15">0</span>+
-          <span class="stat-label">Projects</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="2">0</span>+
-          <span class="stat-label">Years Exp.</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number" data-count="5">0</span>+
-          <span class="stat-label">Happy Clients</span>
-        </div>
-      </div>
-    </div>
-    <div class="hero-scroll">
-      <div class="scroll-indicator">
-        <div class="mouse">
-          <div class="wheel"></div>
-        </div>
-        <span>Scroll Down</span>
-      </div>
-    </div>
-    <div class="floating-shapes">
-      <div class="shape shape-1"></div>
-      <div class="shape shape-2"></div>
-      <div class="shape shape-3"></div>
-      <div class="shape shape-4"></div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="about section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">&lt;about&gt;</span>
-        <h2 class="section-title">About <span class="accent">Me</span></h2>
-        <p class="section-subtitle">Get to know the developer behind the code</p>
-      </div>
-      <div class="about-grid">
-        <div class="about-image-wrapper">
-          <div class="about-image">
-            <img src="assets/images/profile/aarjal.png" alt="Aarjal Bhattarai" class="about-img">
-            <div class="about-image-border"></div>
-            <div class="about-image-dots"></div>
+    <section class="work section-pad" id="projects" aria-labelledby="projects-title">
+      <div class="page-width">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow section-kicker">A few things I’ve made</p>
+            <h2 id="projects-title">Selected <span>work</span></h2>
           </div>
+          <p class="heading-aside torn-note torn-note-work"><span class="heading-aside-line">Some are live. Some are still taking shape.</span><br>That’s part of the fun.</p>
         </div>
-        <div class="about-content">
-          <h3 class="about-heading">A creative developer who loves building beautiful web experiences</h3>
-          <p class="about-text">
-            I'm a frontend web developer with a deep passion for creating engaging, user-centered
-            digital experiences. My journey in web development started with curiosity and quickly
-            grew into a love for transforming designs into functional, responsive interfaces.
-          </p>
-          <p class="about-text">
-            I specialize in building modern websites using HTML, CSS, and JavaScript, with a keen
-            eye for detail, smooth animations, and clean code architecture. I believe every pixel
-            matters and every interaction should feel natural and delightful.
-          </p>
-          <div class="about-info-grid">
-            <div class="about-info-item">
-              <i class="fas fa-map-marker-alt"></i>
-              <span>Nepal</span>
-            </div>
-            <div class="about-info-item">
-              <i class="fas fa-envelope"></i>
-              <span>aarjalbhattarai@gmail.com</span>
-            </div>
-            <div class="about-info-item">
-              <i class="fas fa-graduation-cap"></i>
-              <span>Self-taught Developer</span>
-            </div>
-            <div class="about-info-item">
-              <i class="fas fa-briefcase"></i>
-              <span>Freelance & Open</span>
-            </div>
-          </div>
-          <a href="#contact" class="btn btn-primary">
-            <span>Let's Talk</span>
-            <i class="fas fa-arrow-right"></i>
+
+        <article class="project-feature project-bug">
+          <a class="project-image project-image-large" href="https://the-bug.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open The_Bug live app">
+            <img src="assets/images/projects/the-bug.jpg" alt="The_Bug lost-item reporting form with fields for category, date, location, and description" width="1231" height="611" loading="lazy">
+            <span class="image-corner-note">A lost thing shouldn’t stay lost.</span>
           </a>
-        </div>
-      </div>
-    </div>
-  </section>
+          <div class="project-copy">
+            <div class="project-topline"><span class="project-number">01</span><span class="status status-live"><i aria-hidden="true"></i> Live</span></div>
+            <h3>The_Bug <span class="project-subtitle">/ Lost &amp; Found</span></h3>
+            <p class="project-description">A community platform for reporting lost and found items, then finding the reports that might belong together. People can post an item, browse and filter reports, and make a recovery request.</p>
+            <p class="project-role"><strong>My part</strong> Main contributor on a three-person team.</p>
+            <ul class="project-facts" aria-label="The_Bug technologies"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+            <div class="project-links">
+              <a class="button button-primary" href="https://the-bug.vercel.app/" target="_blank" rel="noopener noreferrer">Open live app <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/Aarjal/The_Bug" target="_blank" rel="noopener noreferrer">View the code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
 
-  <!-- Skills Section -->
-  <section id="skills" class="skills section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">&lt;skills&gt;</span>
-        <h2 class="section-title">My <span class="accent">Skills</span></h2>
-        <p class="section-subtitle">Technologies & tools I work with</p>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-card" data-skill="95">
-          <div class="skill-icon"><i class="fab fa-html5"></i></div>
-          <h3>HTML5</h3>
-          <p>Semantic markup & accessibility</p>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="95"></div>
+        <article class="project-feature project-courseforge">
+          <a class="project-image project-image-large" href="https://aarjal.github.io/CourseForge/" target="_blank" rel="noopener noreferrer" aria-label="Open the CourseForge demo">
+            <img src="assets/images/projects/courseforge.png" alt="CourseForge course library with course search and learning cards" width="2488" height="1550" loading="lazy">
+            <span class="image-corner-note">A place to learn by doing.</span>
+          </a>
+          <div class="project-copy">
+            <div class="project-topline"><span class="project-number">02</span><span class="status status-progress"><i aria-hidden="true"></i> In development</span></div>
+            <h3>CourseForge</h3>
+            <p class="project-description">An e-learning platform concept for instructors to publish structured courses and for students to learn at their own pace. I’m building it in stages and figuring out how the product and its backend should fit together.</p>
+            <p class="project-role"><strong>Current demo</strong> Browse courses, preview chapters, enroll, track progress, and try quizzes. Demo data stays in the browser; the separate API is still being integrated.</p>
+            <ul class="project-facts" aria-label="CourseForge technologies"><li>React</li><li>Vite</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+            <div class="project-links">
+              <a class="button button-primary" href="https://aarjal.github.io/CourseForge/" target="_blank" rel="noopener noreferrer">Try the demo <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/Aarjal/CourseForge" target="_blank" rel="noopener noreferrer">Follow development <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-        </div>
-        <div class="skill-card" data-skill="90">
-          <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
-          <h3>CSS3</h3>
-          <p>Animations, Grid, Flexbox</p>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="90"></div>
-          </div>
-        </div>
-        <div class="skill-card" data-skill="85">
-          <div class="skill-icon"><i class="fab fa-js-square"></i></div>
-          <h3>JavaScript</h3>
-          <p>ES6+, DOM, async patterns</p>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="85"></div>
-          </div>
-        </div>
-        <div class="skill-card" data-skill="88">
-          <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
-          <h3>Responsive Design</h3>
-          <p>Mobile-first, fluid layouts</p>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="88"></div>
-          </div>
-        </div>
-        <div class="skill-card" data-skill="80">
-          <div class="skill-icon"><i class="fas fa-pencil-ruler"></i></div>
-          <h3>UI/UX Basics</h3>
-          <p>Figma, wireframes, prototypes</p>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="80"></div>
-          </div>
-        </div>
-        <div class="skill-card" data-skill="85">
-          <div class="skill-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
-          <h3>Animations</h3>
-          <p>CSS & JS micro-interactions</p>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="85"></div>
-          </div>
-        </div>
-        <div class="skill-card" data-skill="82">
-          <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
-          <h3>Git & Tools</h3>
-          <p>Version control, npm, VS Code</p>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="82"></div>
-          </div>
-        </div>
-        <div class="skill-card" data-skill="78">
-          <div class="skill-icon"><i class="fab fa-react"></i></div>
-          <h3>React Basics</h3>
-          <p>Components, hooks, state</p>
-          <div class="skill-bar">
-            <div class="skill-fill" data-width="78"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+        </article>
 
-  <!-- Projects Section -->
-  <section id="projects" class="projects section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">&lt;projects&gt;</span>
-        <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
-        <p class="section-subtitle">Some of my recent work</p>
-      </div>
-      <div class="project-filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="web">Websites</button>
-        <button class="filter-btn" data-filter="app">Web Apps</button>
-        <button class="filter-btn" data-filter="ui">UI/UX</button>
-      </div>
-      <div class="projects-grid">
-        
+        <div class="secondary-heading">
+          <span class="hand-note">smaller builds &amp; experiments</span>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <article class="secondary-project">
+          <img src="assets/images/projects/time-tracker.png" alt="Site Time Tracker browser extension dashboard showing time spent on websites" width="800" height="500" loading="lazy">
+          <div class="secondary-copy">
+            <div class="project-topline"><span class="status status-live"><i aria-hidden="true"></i> Functional</span><span class="project-context">Built during Grades 11–12</span></div>
+            <h3>Site Time Tracker</h3>
+            <p>A small Chrome extension that totals time spent across tabs and keeps the data on your device. It works; its interface could use another polish pass.</p>
+            <ul class="project-facts" aria-label="Site Time Tracker technologies"><li>JavaScript</li><li>Chrome Extensions API</li><li>Manifest V3</li></ul>
+            <a class="text-link" href="https://github.com/Aarjal/Site_time_tracker" target="_blank" rel="noopener noreferrer">View the extension <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
-        <!-- Project 1: StreamFlix -->
-        <div class="project-card" data-category="app">
-          <div class="project-image">
-            <img src="assets/images/projects/streamflix.jpg" alt="StreamFlix project thumbnail" class="project-thumbnail" loading="lazy">
-            <div class="project-overlay">
-              <a href="#" class="project-link" aria-label="View demo"><i class="fas fa-external-link-alt"></i></a>
-              <a href="https://github.com/Aarjal/PROJECT-1" target="_blank" rel="noopener noreferrer"
-                class="project-link" aria-label="View code"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>StreamFlix — Full-Stack Movie Hub</h3>
-            <p>A multi-page streaming platform featuring secure session-based authentication (CSRF protected), dynamic
-              movie filtering/sorting by genre, custom plan billing selectors, and feedback pipelines.</p>
-            <div class="project-tech">
-              <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
-            </div>
-          </div>
+        <div class="experiments" aria-labelledby="experiments-title">
+          <div class="experiments-heading"><h3 id="experiments-title">Experiments</h3><p class="torn-note torn-note-experiments">Little rabbit holes that taught me something.</p></div>
+          <article class="experiment-card experiment-nexus">
+            <a class="experiment-image" href="https://aarjal.github.io/Nexus/" target="_blank" rel="noopener noreferrer" aria-label="Open the NEXUS live demo"><img src="assets/images/projects/nexus.jpg" alt="NEXUS browser start page with an analog clock, shortcuts, a task list, and a focus timer" width="1344" height="610" loading="lazy"></a>
+            <div class="experiment-copy"><div class="project-topline"><span class="status status-experiment"><i aria-hidden="true"></i> Experiment</span></div><h4>NEXUS</h4><p>A custom new-tab page with a clock, shortcuts, daily tasks, and a five-minute focus timer.</p><div class="experiment-links"><a class="text-link" href="https://aarjal.github.io/Nexus/" target="_blank" rel="noopener noreferrer">Try it <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/Aarjal/Nexus" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a></div></div>
+          </article>
+          <article class="experiment-card experiment-hellos">
+            <div class="desktop-doodle" aria-hidden="true"><div class="desktop-screen"><span></span><span></span><span></span><i>⌂</i><i>▤</i><i>⚙</i></div><div class="desktop-base"></div></div>
+            <div class="experiment-copy"><div class="project-topline"><span class="status status-experiment"><i aria-hidden="true"></i> Early playable build</span></div><h4>HELL-OS</h4><p>A browser-based desktop experiment with windows, a file manager, settings, and a right-click menu. Still a work in progress.</p><div class="experiment-links"><a class="text-link" href="https://aarjal.github.io/HellOS/" target="_blank" rel="noopener noreferrer">Try the demo <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/Aarjal/HellOS" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a></div></div>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <!-- Project 2: The Cube -->
-        <div class="project-card" data-category="ui">
-          <div class="project-image">
-            <img src="assets/images/projects/the-cube.jpg" alt="The Cube project thumbnail" class="project-thumbnail" loading="lazy">
-            <div class="project-overlay">
-              <a href="#" class="project-link" aria-label="View demo"><i class="fas fa-external-link-alt"></i></a>
-              <a href="https://github.com/Aarjal/The-Cube" target="_blank" rel="noopener noreferrer"
-                class="project-link" aria-label="View code"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>The Cube — 3D Scrollytelling</h3>
-            <p>A premium luxury-tech product landing page featuring an interactive 3D Rubik's Cube. Users control
-              speedcubing algorithms and dynamic WebGL camera angles through smooth scroll inputs.</p>
-            <div class="project-tech">
-              <span>Next.js</span><span>Three.js</span><span>React Three Fiber</span><span>Framer
-                Motion</span><span>Tailwind CSS</span>
-            </div>
-          </div>
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <div class="page-width about-layout">
+        <div class="about-intro">
+          <p class="eyebrow section-kicker">A bit of backstory</p>
+          <h2 id="about-title">It started with<br>a little <span>curiosity.</span></h2>
+          <p class="about-lede">When I was little, I’d sit with my pencils doing homework while my brother built things on his computer.</p>
+          <p>I remember him making a Tic-Tac-Toe game and experimenting with face recognition. I had no idea how any of it worked. I just remember being fascinated by the things he could make.</p>
+          <p>Years later, after my SEE exams, I finally had the time to explore that world myself. During +2 at Trinity, I learned C and the fundamentals, alongside the basics of HTML, CSS, JavaScript, PHP, and MySQL.</p>
+          <p>Somewhere along the way, “that’s cool” became <em>“I want to build that.”</em> Quite often, I still have no idea how yet. That’s usually where the fun begins.</p>
+          <a class="text-link about-more" href="https://github.com/Aarjal" target="_blank" rel="noopener noreferrer">More of what I’m making <span aria-hidden="true">↗</span></a>
         </div>
-        <!-- Project 3: Smart Web Finder -->
-        <div class="project-card" data-category="web">
-          <div class="project-image">
-            <img src="assets/images/projects/web-finder.jpg" alt="Smart Web Finder project thumbnail" class="project-thumbnail" loading="lazy">
-            <div class="project-overlay">
-              <a href="#" class="project-link" aria-label="View demo"><i class="fas fa-external-link-alt"></i></a>
-              <a href="https://github.com/Aarjal/Web-finder" target="_blank" rel="noopener noreferrer"
-                class="project-link" aria-label="View code"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Smart Web Finder</h3>
-            <p>An intelligent static search and website discovery engine that shortlists curated platforms by intent.
-              Features a typo-tolerant nearest-match engine, active chip filters, and local search caching.</p>
-            <div class="project-tech">
-              <span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>Fetch API</span><span>Local Storage</span>
-            </div>
-          </div>
-        </div>
+        <aside class="curiosity-note" aria-label="A note about curiosity">
+          <span class="paper-pin" aria-hidden="true"></span>
+          <p class="note-label">A small personal rule</p>
+          <blockquote>I’m curious about a lot of things, and I like becoming good at them.</blockquote>
+          <p>If something catches my attention, I’ll keep at it until I can confidently say I’ve learned my way around it. My commitment tends to follow my curiosity.</p>
+          <span class="hand-note note-signoff">still figuring things out :)</span>
+          <svg class="note-squiggle" viewBox="0 0 170 36" aria-hidden="true"><path d="M3 24C26 6 41 9 57 21s30 9 43-2 27-12 38-3 20 10 29 0" /></svg>
+        </aside>
+      </div>
+    </section>
 
-        <!-- Project 4: Site Time Tracker -->
-        <div class="project-card" data-category="app">
-          <div class="project-image">
-            <img src="assets/images/projects/time-tracker.png" alt="Site Time Tracker project thumbnail" class="project-thumbnail" loading="lazy">
-            <div class="project-overlay">
-              <a href="https://github.com/Aarjal/Time_tracker/releases/download/v1.0.0/site-time-tracker.crx"
-                class="project-link" aria-label="Download extension"><i class="fas fa-download"></i></a>
-              <a href="https://github.com/Aarjal/Time_tracker" target="_blank" rel="noopener noreferrer"
-                class="project-link" aria-label="View code"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="project-info">
-            <h3>Site Time Tracker Chrome Extension</h3>
-            <p>A lightweight, privacy-first Manifest V3 Chrome Extension passively tracking time spent on active tabs.
-              Features a beautiful, secure dark-theme dashboard with per-domain statistics.</p>
-            <div class="project-tech">
-              <span>Chrome Extensions API</span><span>Manifest
-                V3</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
-            </div>
-          </div>
+    <section class="skills section-pad" id="skills" aria-labelledby="skills-title">
+      <div class="page-width skills-layout">
+        <div class="skills-heading"><p class="eyebrow section-kicker">Tools in the kit</p><h2 id="skills-title">Things I can<br><span>build with.</span></h2><p class="torn-note torn-note-skills">No score bars. Just an honest split between what I can work with on my own and what I’m learning now.</p></div>
+        <div class="skill-groups">
+          <div class="skill-group"><h3><span class="skill-mark skill-mark-ready" aria-hidden="true">✓</span> Comfortable building independently</h3><ul class="skill-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>C</li></ul></div>
+          <div class="skill-group skill-group-learning"><h3><span class="skill-mark skill-mark-learning" aria-hidden="true">↗</span> Currently learning &amp; exploring</h3><ul class="skill-list"><li>Node.js &amp; backend development</li><li>Vite</li><li>Python</li><li>PHP</li><li>MySQL</li><li>MongoDB</li></ul></div>
+          <p class="beyond-code"><strong>Beyond code:</strong> team collaboration, public speaking, hardware troubleshooting, video editing, and animation.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Services Section -->
-  <section id="services" class="services section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">&lt;services&gt;</span>
-        <h2 class="section-title">What I <span class="accent">Offer</span></h2>
-        <p class="section-subtitle">Services tailored to bring your vision to life</p>
-      </div>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-code"></i></div>
-          <h3>Frontend Development</h3>
-          <p>Building fast, responsive, and interactive websites using modern HTML, CSS, and JavaScript with clean,
-            maintainable code.</p>
-          <div class="service-features">
-            <span><i class="fas fa-check"></i> Clean Code</span>
-            <span><i class="fas fa-check"></i> Performance</span>
-            <span><i class="fas fa-check"></i> SEO Ready</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
-          <h3>Responsive Web Design</h3>
-          <p>Pixel-perfect designs that adapt seamlessly across all devices and screen sizes, ensuring a consistent user
-            experience.</p>
-          <div class="service-features">
-            <span><i class="fas fa-check"></i> Mobile First</span>
-            <span><i class="fas fa-check"></i> Cross-browser</span>
-            <span><i class="fas fa-check"></i> Fluid Grids</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-rocket"></i></div>
-          <h3>Landing Pages</h3>
-          <p>High-converting landing pages designed to capture attention, drive engagement, and convert visitors into
-            customers.</p>
-          <div class="service-features">
-            <span><i class="fas fa-check"></i> Fast Loading</span>
-            <span><i class="fas fa-check"></i> CTA Focused</span>
-            <span><i class="fas fa-check"></i> A/B Ready</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-sparkles"></i></div>
-          <h3>Interactive UI</h3>
-          <p>Creating engaging micro-interactions, smooth animations, and dynamic user interfaces that leave a lasting
-            impression.</p>
-          <div class="service-features">
-            <span><i class="fas fa-check"></i> Animations</span>
-            <span><i class="fas fa-check"></i> Transitions</span>
-            <span><i class="fas fa-check"></i> UX Focused</span>
-          </div>
+    <section class="milestones section-pad" id="milestones" aria-labelledby="milestones-title">
+      <div class="page-width">
+        <div class="section-heading section-heading-row"><div><p class="eyebrow section-kicker">A few markers along the way</p><h2 id="milestones-title">Milestones &amp; <span>experiences</span></h2></div><p class="heading-aside">The people, projects, and programs<br>that have shaped my path so far.</p></div>
+        <div class="milestone-grid">
+          <article class="milestone-card milestone-highlight"><span class="milestone-label">Team win</span><h3>Sci-Tech Fest</h3><p>Our team won Trinity’s intra-college exhibition, then represented the college and won again at the inter-college event. I was Team Leader and Technical Lead, leading the software, hardware, and story behind our concept.</p><span class="milestone-doodle" aria-hidden="true">✳</span></article>
+          <article class="milestone-card"><span class="milestone-label">Learning</span><h3>Courses &amp; workshops</h3><p>Earned a certificate for Harvard’s CS50 Python course and completed Stardance (30+ hours). Also took part in COSMOS Hackathon, Campfire Kathmandu Game Jam, a Full Stack Development Workshop, Youth IT Career Carnival, and a Youth Passion Club robotics workshop.</p></article>
+          <article class="milestone-card milestone-academic"><span class="milestone-label">Education</span><h3>Computer Engineering</h3><p><strong>Pulchowk Engineering Campus</strong> · Current</p><p>Trinity International College · +2, GPA 3.81<br>SEE · GPA 3.95</p><span class="academic-note">inter-school quiz &amp; handwriting winner;<br>around 20 academic / sports recognitions</span></article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Timeline Section -->
-  <section id="timeline" class="timeline section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">&lt;journey&gt;</span>
-        <h2 class="section-title">My <span class="accent">Journey</span></h2>
-        <p class="section-subtitle">Education, growth, and milestones</p>
-      </div>
-      <div class="timeline-wrapper">
-        <div class="timeline-line"></div>
-        <!-- Milestone 1: 2024 - Present -->
-        <div class="timeline-item" data-aos="left">
-          <div class="timeline-dot"><i class="fas fa-laptop-code"></i></div>
-          <div class="timeline-card">
-            <span class="timeline-date">2024 — Present</span>
-            <h3>Designing & Architecting Custom Apps</h3>
-            <p>Focused on building production-ready, client-side tools and advanced interactive environments. Designed a
-              Chrome Web Extension (Site Time Tracker) with Manifest V3 and LocalStorage, and a highly optimized search
-              discovery application (Smart Web Finder) incorporating fuzzy matching and offline caching.</p>
-          </div>
-        </div>
-        <!-- Milestone 2: 2024 -->
-        <div class="timeline-item" data-aos="right">
-          <div class="timeline-dot"><i class="fas fa-cube"></i></div>
-          <div class="timeline-card">
-            <span class="timeline-date">2024</span>
-            <h3>Creative Engineering & Three.js</h3>
-            <p>Developed "The Cube," a luxury-tech cinematic scrollytelling application. Integrated Three.js and React
-              Three Fiber to render a mechanically precise, 3D Rubik's Cube with scroll-driven physics-based rotation
-              and high-performance WebGL Canvas optimization.</p>
-          </div>
-        </div>
-        <!-- Milestone 3: 2023 -->
-        <div class="timeline-item" data-aos="left">
-          <div class="timeline-dot"><i class="fas fa-tv"></i></div>
-          <div class="timeline-card">
-            <span class="timeline-date">2023</span>
-            <h3>StreamFlix Full-Stack Application</h3>
-            <p>Engineered "StreamFlix" as a comprehensive PHP project. Developed secure session-based authentication,
-              CSRF protections, local MySQL database integration, and dynamic multi-parameter movie filtering pipelines.
-            </p>
-          </div>
-        </div>
-        <!-- Milestone 4: 2023 -->
-        <div class="timeline-item" data-aos="right">
-          <div class="timeline-dot"><i class="fas fa-code"></i></div>
-          <div class="timeline-card">
-            <span class="timeline-date">2023</span>
-            <h3>Advanced JS & Performance Optimization</h3>
-            <p>Mastered asynchronous JavaScript (ES6+), DOM structures, custom event handling, Chrome Web Extension
-              APIs, CSS visual rendering models, and Git version control workflows.</p>
-          </div>
-        </div>
-        <!-- Milestone 5: 2022 -->
-        <div class="timeline-item" data-aos="left">
-          <div class="timeline-dot"><i class="fas fa-rocket"></i></div>
-          <div class="timeline-card">
-            <span class="timeline-date">2022</span>
-            <h3>Foundations of Web Engineering</h3>
-            <p>Started learning core web principles, HTML5 semantic markup, CSS3 layouts (Grid & Flexbox), responsive
-              design patterns, and building first interactive web pages.</p>
-          </div>
+    <section class="outside section-pad" id="outside" aria-labelledby="outside-title">
+      <div class="page-width">
+        <div class="outside-heading"><div><p class="eyebrow section-kicker">More tabs open than just the browser</p><h2 id="outside-title">Outside the <span>terminal...</span></h2></div><p class="torn-note torn-note-outside">Interests don’t all need to become careers. Sometimes it’s enough to follow the question.</p></div>
+        <div class="outside-grid">
+          <article class="interest interest-writing"><span class="interest-icon" aria-hidden="true">✎</span><h3>Questions without easy answers</h3><p>Human psychology, emotions, right and wrong, faith, death, and why two people can see the same moment differently.</p><span class="hand-note interest-note">thinking in layers</span></article>
+          <article class="interest interest-music"><span class="interest-icon" aria-hidden="true">♫</span><h3>Music, all kinds</h3><p>No fixed genre. Usually there’s something in my ears.</p><span class="hand-note interest-note">genre? what’s that?</span></article>
+          <article class="interest interest-games"><span class="interest-icon" aria-hidden="true">♟</span><h3>Games &amp; friendly rivalries</h3><p>Mobile Legends, the occasional chess game, and whatever gets people around a table.</p><span class="hand-note interest-note">not a grandmaster</span></article>
+          <article class="interest interest-making"><span class="interest-icon" aria-hidden="true">✳</span><h3>Making things by hand</h3><p>Sketching, drawing, stickman animation, video editing, and trying new creative tools.</p><span class="hand-note interest-note">still learning</span></article>
+          <article class="perspective-card">
+            <div class="six-nine" aria-hidden="true"><span class="six-label">6</span><svg viewBox="0 0 220 100"><path d="M10 50h200M108 8v84"/><circle cx="108" cy="50" r="7"/></svg><span class="nine-label">9</span></div>
+            <p>Same shape. Different side of the table.</p>
+            <span class="hand-note">perspective changes the picture</span>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="contact section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">&lt;contact&gt;</span>
-        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
-        <p class="section-subtitle">Have a project in mind? Let's build something amazing together</p>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <h3>Let's talk about your project</h3>
-          <p>I'm always excited to work on new projects and collaborate with creative minds. Drop me a message and I'll
-            get back to you within 24 hours.</p>
-          <div class="contact-details">
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-              <div>
-                <h4>Email</h4>
-                <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=aarjalbhattarai@gmail.com" target="_blank" rel="noopener noreferrer">aarjalbhattarai@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
-              <div>
-                <h4>Location</h4>
-                <span>Nepal</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-clock"></i></div>
-              <div>
-                <h4>Availability</h4>
-                <span>Mon — Fri, 9am — 6pm NPT</span>
-              </div>
-            </div>
-          </div>
-          <div class="contact-socials">
-            <a href="https://github.com/Aarjal" target="_blank" rel="noopener noreferrer" class="social-link"
-              aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/aarjal-bhattarai-242139409/" target="_blank" rel="noopener noreferrer"
-              class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://x.com/aarjal_" target="_blank" class="social-link" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-            <a href="https://www.instagram.com/aarjal__/" target="_blank" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          </div>
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="page-width contact-layout">
+        <div class="contact-copy"><p class="eyebrow section-kicker">That’s enough about me</p><h2 id="contact-title">What are <span>you curious</span> about?</h2><p>If something here made you think of a project, a question, or just a conversation, I’d like to hear about it.</p>
+          <a class="contact-email" href="mailto:aarjalbhattarai@gmail.com">aarjalbhattarai@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="social-links"><a href="https://github.com/Aarjal" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/aarjal-bhattarai-242139409/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://x.com/aarjal_" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">↗</span></a></div>
         </div>
         <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="3a99cd8b-6229-4101-a2dd-a134c1dd104a">
-          <div class="form-group">
-            <input type="text" id="name" name="name" required placeholder=" ">
-            <label for="name">Your Name</label>
-            <span class="form-line"></span>
-          </div>
-          <div class="form-group">
-            <input type="email" id="email" name="email" required placeholder=" ">
-            <label for="email">Your Email</label>
-            <span class="form-line"></span>
-          </div>
-          <div class="form-group">
-            <input type="text" id="subject" name="subject" required placeholder=" ">
-            <label for="subject">Subject</label>
-            <span class="form-line"></span>
-          </div>
-          <div class="form-group">
-            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
-            <label for="message">Your Message</label>
-            <span class="form-line"></span>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">
-            <span>Send Message</span>
-            <i class="fas fa-paper-plane"></i>
-          </button>
+          <input type="hidden" name="subject" value="Portfolio message for Aarjal">
+          <div class="form-row"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="form-row"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="form-row"><label for="message">What’s on your mind?</label><textarea id="message" name="message" rows="4" required></textarea></div>
+          <button class="button button-dark" type="submit"><span>Send a note</span><span aria-hidden="true">↗</span></button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
         </form>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Thank You Section -->
-  <section id="thank-you" class="thank-you section">
-    <div class="container">
-      <div class="thank-you-card">
-        <div class="thank-you-icon"><i class="fas fa-circle-check"></i></div>
-        <h2>Message sent successfully!</h2>
-        <p>
-          Thank you for reaching out. I’ll review your submission and get back to you soon.
-        </p>
-        <div class="thank-you-actions">
-          <a href="#hero" class="btn btn-primary" id="thankYouBackBtn">
-            <span>Go Back</span>
-            <i class="fas fa-arrow-left"></i>
-          </a>
-          <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=aarjalbhattarai@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            <span>Send Email</span>
-            <i class="fas fa-envelope"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <a href="#hero" class="footer-logo">&lt;A/&gt;</a>
-          <p>Crafting digital experiences with passion, precision, and modern web technologies.</p>
-        </div>
-        <div class="footer-links">
-          <h4>Quick Links</h4>
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
-          <a href="#services">Services</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="footer-social">
-          <h4>Connect</h4>
-          <div class="footer-social-links">
-            <a href="https://github.com/Aarjal" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
-                class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/aarjal-bhattarai-242139409/" target="_blank" rel="noopener noreferrer"
-              aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://x.com/aarjal_" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-            <a href="https://www.instagram.com/aarjal__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Aarjal. All rights reserved.</p>
-      </div>
-    </div>
+  <footer class="site-footer">
+    <div class="page-width footer-inner"><a class="wordmark" href="#home">aarjal<span>.</span></a><p>Built with curiosity in Kathmandu, Nepal.</p><a class="back-top" href="#home">Back to top ↑</a><small>© <span id="year">2026</span> Aarjal Bhattarai</small></div>
   </footer>
-
-  <script src="js/main.js"></script>
+  <script src="js/main.js" defer></script>
 </body>
-
 </html>
