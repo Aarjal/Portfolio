@@ -200,7 +200,7 @@
 .interest p { max-width: 430px; margin-top: 10px; color: var(--ink-soft); font-size: .92rem; }
 .interest-note { position: absolute; right: 18px; bottom: 15px; transform: rotate(-5deg); font-size: 1.08rem; }
 .chess-board { position: absolute; z-index: 0 !important; right: 25px; bottom: 22px; width: 82px; aspect-ratio: 1; transform: rotate(3deg); border: 6px solid #f8f3e7; background: conic-gradient(#75866f 25%,#e9dfca 0 50%,#75866f 0 75%,#e9dfca 0) 0 0 / 25% 25%; box-shadow: 3px 4px 0 rgba(40,39,34,.16); }
-.chess-invite { display: inline-block; margin-top: 16px; padding: 8px 14px; transform: rotate(-2deg); background: #f5e3bc; clip-path: polygon(0 8%,10% 0,21% 5%,34% 0,48% 4%,61% 0,75% 5%,88% 0,100% 8%,97% 30%,100% 52%,97% 73%,100% 94%,86% 100%,70% 96%,54% 100%,38% 96%,22% 100%,0 94%,3% 74%,0 52%,3% 30%); font-size: 1rem; text-decoration: none; }
+.chess-invite { display: inline-block; margin-top: 16px; padding: 8px 14px; transform: rotate(-2deg); background: #f5e3bc; clip-path: polygon(0 8%,10% 0,21% 5%,34% 0,48% 4%,61% 0,75% 5%,88% 0,100% 8%,97% 30%,100% 52%,97% 73%,100% 94%,86% 100%,70% 96%,54% 100%,38% 96%,22% 100%,0 94%,3% 74%,0 52%,3% 30%); color: var(--terracotta-deep); font-size: 1.35rem; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; transition: color var(--ease), transform var(--ease); }
 .chess-invite:hover { color: var(--terracotta); transform: rotate(0deg) translateY(-2px); }
 .perspective-card { position: relative; display: flex; min-height: 250px; flex-direction: column; align-items: center; justify-content: center; padding: 22px; overflow: hidden; background: var(--sage); color: #fffaf2; text-align: center; box-shadow: 6px 7px 0 #cfd7c6; }
 .six-nine { position: relative; display: flex; width: min(100%, 360px); align-items: center; justify-content: space-between; }
@@ -296,7 +296,6 @@
   .interest-writing::before { top: 12px; right: 13px; width: 48px; height: 60px; }
   .interest-chess { padding-bottom: 100px; }
   .chess-board { right: 15px; bottom: 17px; width: 62px; }
-  .chess-invite { bottom: 15px; left: 16px; font-size: .95rem; }
   .interest h3 { font-size: 1.2rem; }
   .interest-note { font-size: .95rem; }
   .contact-layout { gap: 29px; }
@@ -320,7 +319,7 @@
   .interest p { font-size: .8rem; }
   .interest-chess { padding-bottom: 100px; }
   .interest-writing::before { display: none; }
-  .chess-invite { padding: 6px 9px; font-size: .82rem; white-space: nowrap; }
+  .chess-invite { padding: 6px 9px; font-size: .85rem; }
   .contact-email { font-size: 1.2rem; }
   .social-links { gap: 13px; }
 }
