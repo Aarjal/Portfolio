@@ -82,6 +82,7 @@
 .heading-aside { text-align: right; }
 .project-feature { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(300px,.9fr); align-items: center; gap: clamp(34px, 6vw, 76px); padding-block: 34px; border-top: 1px solid var(--line); }
 .project-feature + .project-feature { margin-top: 28px; }
+.project-lost-found .project-image img { aspect-ratio: 1231 / 611; object-fit: contain; }
 .project-image { position: relative; display: block; overflow: hidden; background: var(--paper-deep); }
 .project-image-large { padding: 18px; border: 1px solid var(--line); box-shadow: 7px 8px 0 var(--paper-deep); }
 .project-image img { width: 100%; height: auto; aspect-ratio: 1.62; object-fit: cover; object-position: top center; transition: transform 300ms ease; }
