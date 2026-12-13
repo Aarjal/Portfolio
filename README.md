@@ -1,74 +1,29 @@
-# Aarjal's Personal Portfolio
+# Aarjal Bhattarai — Portfolio
 
-This repository contains the source code for my personal portfolio website. It is a single-page static site built with HTML, CSS, and vanilla JavaScript.
+Personal portfolio for [aarjalbhattarai.com.np](https://aarjalbhattarai.com.np/). The site is a lightweight, single-page static website built with semantic HTML, CSS, and a small amount of vanilla JavaScript.
 
-Live site: [aarjalbhattarai.com.np](http://aarjalbhattarai.com.np)
+## Project files
 
-## What’s included
+- `index.html` — page structure, project information, metadata, analytics, and contact form.
+- `css/style.css` — imports the base styles and page sections.
+- `css/base.css` — design tokens, reset, shared layout, and reduced-motion support.
+- `css/sections.css` — responsive page layouts and components.
+- `js/main.js` — accessible mobile navigation and Web3Forms contact submission.
+- `assets/images/` — portrait, favicon, and project screenshots.
+- `CNAME` — custom-domain configuration. Keep this file in the repository root.
 
-- Dark/light glassmorphism UI
-- Smooth section reveal animations
-- Custom cursor and scroll progress bar
-- Hero particle background
-- Featured projects with real thumbnails
-- Web3Forms-powered contact form
-- In-page thank-you confirmation state
+## Run locally
 
-## Project structure
+Open `index.html` in a browser, or start a static server from the repository root:
 
-- [index.html](index.html) — main page structure and content
-- [css/style.css](css/style.css) — imports the base and section styles
-- [css/base.css](css/base.css) — global resets, variables, loader, cursor, and shared UI styles
-- [css/sections.css](css/sections.css) — section layouts, cards, contact form, thank-you panel, and responsive rules
-- [js/main.js](js/main.js) — animations, theme toggle, particle background, project filters, reveal logic, and form submission flow
-- [assets/images/profile/](assets/images/profile/) — profile image assets
-- [assets/images/projects/](assets/images/projects/) — project thumbnails used in the featured projects section
-- [CNAME](CNAME) — custom domain configuration
-
-## Current content setup
-
-### Featured projects
-Each featured project card now uses a thumbnail image from [assets/images/projects/](assets/images/projects/):
-
-- `streamflix.jpg`
-- `the-cube.jpg`
-- `web-finder.jpg`
-- `time-tracker.png`
-
-### Contact form
-The contact section is connected to Web3Forms using the existing access key in [index.html](index.html). On successful submission:
-
-- the form is cleared
-- the success panel appears inside the page
-- clicking Go Back hides the panel again
-
-There is no separate thank-you page anymore.
-
-## Running locally
-
-Open [index.html](index.html) directly in your browser, or run a local server if you prefer.
-
-Example:
-
-```powershell
+```sh
 python -m http.server 8000
 ```
 
-Then visit http://localhost:8000.
-
-## Customization
-
-- Update text and layout in [index.html](index.html)
-- Change colors and spacing in [css/base.css](css/base.css) and [css/sections.css](css/sections.css)
-- Adjust animations and contact form behavior in [js/main.js](js/main.js)
-- Replace project thumbnails in [assets/images/projects/](assets/images/projects/)
+Then visit <http://localhost:8000>.
 
 ## Deployment
 
-This project is ready for static hosting such as GitHub Pages. The `CNAME` file already points to the custom domain `aarjalbhattarai.com.np`.
+This repository remains a root-level static site. It has no build step or package dependencies. The existing hosting and deployment setup are intentionally left in place; `CNAME` continues to point to `aarjalbhattarai.com.np`.
 
----
-
-## License
-
-Feel free to clone, modify, and use this code for your own personal portfolio.
+The contact form uses Web3Forms and the site retains its existing Google Analytics measurement ID.
